@@ -59,21 +59,4 @@ I am a passionate **Software Developer** based in **Spain 🇪🇸** focused on 
 - 🏗️ Structured following clean, modular backend architectural patterns.
 - 📖 Automated interactive documentation with **Swagger UI** and **ReDoc**.
 
----
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JoseJavierTudela&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Jose Javier's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseJavierTudela&layout=compact&theme=dark&hide_border=true" alt="Top Languages" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JoseJavierTudela&theme=dark&hide_border=true" alt="GitHub Streak" width="96%" />
-</p>
-
----
-
-<p align="center">
-  <i>⚡ "Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live." — John Woods</i>
-</p>
