@@ -7,7 +7,7 @@
 
 ### 🚀 Desarrollador Backend Junior | Entusiasta de Python y Java
 
-Soy un **Desarrollador de Software** ubicado en **España 🇪🇸**, enfocado en la construcción de soluciones backend eficientes, seguras y limpias. Me apasiona resolver problemas complejos de arquitectura, aprender nuevas tecnologías e integrar Inteligencia Artificial en aplicaciones prácticas.
+Soy un **Desarrollador de Software** ubicado en **España**, enfocado en la construcción de soluciones backend eficientes, seguras y limpias. Me apasiona resolver problemas complejos de arquitectura, aprender nuevas tecnologías e integrar Inteligencia Artificial en aplicaciones prácticas.
 
 - 🗣️ **Nivel de Inglés:** **C1 (Avanzado)** — Competencia fluida para trabajar en entornos internacionales y remotos.
 - 🎯 **Enfoque Principal:** Arquitectura Backend, APIs RESTful, Diseño de Bases de Datos y *Clean Code*.
