@@ -23,12 +23,11 @@ I am a passionate **Software Developer** based in **Spain 🇪🇸** focused on 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
 ### **Databases & ORM**
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71E00?style=for-the-badge&logo=python&logoColor=white)
 
@@ -52,11 +51,25 @@ I am a passionate **Software Developer** based in **Spain 🇪🇸** focused on 
 
 ---
 
+### 🍃 [FastAPI CRUD MongoDB — Async NoSQL Integration](https://github.com/JoseJavierTudela/FastApiCRUD_MongoDB)
+> A modern RESTful API implementation demonstrating full CRUD operations using **FastAPI** and **MongoDB** for high-performance NoSQL database interactions.
+
+- ⚡ Asynchronous database interactions leveraging async driver workflows.
+- 🛡️ Strict data validation, serialization, and typing powered by **Pydantic**.
+- 🏗️ Structured following clean, modular backend architectural patterns.
+- 📖 Automated interactive documentation with **Swagger UI** and **ReDoc**.
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JoseJavierTudela&show_icons=true&theme=tokyonight&hide_border=true" alt="Jose Javier's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseJavierTudela&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=JoseJavierTudela&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Jose Javier's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseJavierTudela&layout=compact&theme=dark&hide_border=true" alt="Top Languages" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JoseJavierTudela&theme=dark&hide_border=true" alt="GitHub Streak" width="96%" />
 </p>
 
 ---
