@@ -1,4 +1,4 @@
-# ¡Hola! Soy Jose Javier 👋 
+# ¡Hola! Soy Jose Javier 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jos%C3%A9-javier-tudela-saiz-636a78100"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" /></a>
@@ -7,7 +7,7 @@
 
 ### 🚀 Desarrollador Backend Junior | Entusiasta de Python y Java
 
-Soy un **Desarrollador de Software** ubicado en **España**, enfocado en la construcción de soluciones backend eficientes, seguras y limpias. Me apasiona resolver problemas complejos de arquitectura, aprender nuevas tecnologías e integrar Inteligencia Artificial en aplicaciones prácticas.
+Soy un **Desarrollador de Software** ubicado en **España 🇪🇸**, enfocado en la construcción de soluciones backend eficientes, seguras y limpias. Me apasiona resolver problemas complejos de arquitectura, aprender nuevas tecnologías e integrar Inteligencia Artificial en aplicaciones prácticas.
 
 - 🗣️ **Nivel de Inglés:** **C1 (Avanzado)** — Competencia fluida para trabajar en entornos internacionales y remotos.
 - 🎯 **Enfoque Principal:** Arquitectura Backend, APIs RESTful, Diseño de Bases de Datos y *Clean Code*.
@@ -49,6 +49,16 @@ Soy un **Desarrollador de Software** ubicado en **España**, enfocado en la cons
 - 📁 Procesamiento asíncrono de archivos multiformato (`.py`, `.js`, `.ts`, `.go`, etc.) con detección automática de lenguaje.
 - 🗄️ Historial de auditorías persistente utilizando **SQLAlchemy ORM** y **SQLite**.
 - 📐 Diseñado siguiendo principios de **Clean Architecture** y modelo BYOK (*Bring Your Own Key*).
+
+---
+
+### 📅 [Sistemas Reservas Backend — API de Gestión de Reservas](https://github.com/JoseJavierTudela/Sistemas_Reservas_Backend)
+> API RESTful para la gestión integral de reservas, autenticación de usuarios y administración de disponibilidad de recursos.
+
+- 🔐 Control de acceso y autenticación basada en roles para garantizar la seguridad de los endpoints.
+- ⚡ Lógica de negocio optimizada para el control de horarios, disponibilidad y prevención de solapamientos.
+- 🗄️ Modelado de datos robusto enfocado en la integridad referencial y alto rendimiento en consultas.
+- 🏗️ Estructura backend limpia, escalable y lista para integrarse con clientes frontend o móviles.
 
 ---
 
